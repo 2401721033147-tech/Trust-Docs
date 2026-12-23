@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #EEF4FF;
+    color: #0F172A;
+  }
+
+  body {
+    font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.22), transparent 42%),
+      radial-gradient(circle at 88% 14%, rgba(225, 29, 72, 0.18), transparent 42%),
+      radial-gradient(circle at 50% 85%, rgba(59, 130, 246, 0.14), transparent 50%),
+      linear-gradient(160deg, #F8FAFF 0%, #EAF1FF 48%, #FFF0F5 100%);
+    background-attachment: fixed;
+    color: #0F172A;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 3D Perspective Utilities */
+.perspective-1400 {
+  perspective: 1400px;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Upgraded Bright Royal Frosted Glass */
+.royal-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(241, 246, 255, 0.66) 55%,
+    rgba(255, 242, 246, 0.72) 100%
+  );
+  backdrop-filter: blur(24px) saturate(185%);
+  -webkit-backdrop-filter: blur(24px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 24px 60px -16px rgba(29, 78, 216, 0.18),
+    0 12px 32px -12px rgba(225, 29, 72, 0.14),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95);
+}
+
+.royal-glass-subtle {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(244, 248, 255, 0.52) 100%
+  );
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    0 12px 32px -10px rgba(37, 99, 235, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.royal-gradient-btn {
+  background: linear-gradient(135deg, #E11D48 0%, #BE123C 38%, #2563EB 100%);
+  box-shadow:
+    0 12px 28px -6px rgba(225, 29, 72, 0.38),
+    0 8px 20px -6px rgba(37, 99, 235, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.royal-gradient-btn:hover {
+  background: linear-gradient(135deg, #F43F5E 0%, #E11D48 38%, #3B82F6 100%);
+  box-shadow:
+    0 16px 34px -6px rgba(225, 29, 72, 0.48),
+    0 10px 24px -6px rgba(37, 99, 235, 0.42);
+}
+
+/* Bright Royal Frosted Glass overrides for inner workspace pages */
+.royal-workspace .bg-white {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.86) 0%,
+    rgba(245, 248, 255, 0.72) 100%
+  ) !important;
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  box-shadow:
+    0 14px 38px -12px rgba(37, 99, 235, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.royal-workspace .bg-\[\#F8FAFC\] {
+  background-color: rgba(238, 244, 255, 0.72) !important;
+}
+
+.royal-workspace .border-slate-200 {
+  border-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.royal-workspace .border-slate-300 {
+  border-color: rgba(37, 99, 235, 0.22) !important;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #101827 !important;
+  }
+}
